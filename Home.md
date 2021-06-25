@@ -1,2 +1,2 @@
 # Welcome to Musemio Calibration Method Wiki
-## Calibroom Unitypackage how-to Guide
+## The Calibroom Plugin How-to Guide
