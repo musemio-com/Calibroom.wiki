@@ -1,6 +1,8 @@
 # Welcome to Musemio Calibration Method Wiki
 ## The Calibroom Plugin How-to Guide
 
+![Calibroom Overall](https://github.com/musemio-com/calibroom-wiki/blob/main/Images/calirboom_plugin_overall.jpg)
+
 ## Content
 
 * [1. Installation Setup](https://github.com/musemio-com/Calibroom/wiki/1.-Installation-Setup)
