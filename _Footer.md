@@ -1,1 +1,1 @@
-The Calibration Method is developed by Musemio for the XR4All open call.
+The Calibration Method is developed by Musemio in collaboration with 3Dvizit for the XR4All open call.
